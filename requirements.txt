@@ -1,0 +1,9 @@
+# Requirements inferred from HMAPF_IP.ipynb imports
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+# Optional for running notebooks
+jupyter
